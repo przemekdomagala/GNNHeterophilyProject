@@ -1,0 +1,9 @@
+[minesweeper] tuning
+  7 runs to do with 1 worker(s)
+  [7/7] elapsed 15.4 min, eta 0.0 min
+[minesweeper] final evaluation
+  30 runs to do with 1 worker(s)
+  [10/30] elapsed 6.3 min, eta 12.6 min
+  [20/30] elapsed 13.4 min, eta 6.7 min
+  [30/30] elapsed 19.9 min, eta 0.0 min
+[minesweeper] done, 0 failed run(s)

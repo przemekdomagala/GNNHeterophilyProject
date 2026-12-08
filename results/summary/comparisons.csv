@@ -1,0 +1,5 @@
+dataset,comparison,A,B,score,diff,ci_low,ci_high,outcome
+minesweeper,H1: best specialised vs best standard,fagcn,sage,test,-0.0371853,-0.039999484166666655,-0.03476689416666666,B better
+minesweeper,H2: MLP vs best GNN,mlp,sage,test,-0.42752546666666663,-0.43450199083333324,-0.42060840000000005,B better
+minesweeper,H3: GAT-sep vs GAT,gatsep,gat,test,0.013451100000000016,0.011045546666666704,0.015253404166666651,A better
+minesweeper,H3 support: SAGE vs GCN,sage,gcn,test,0.019477966666666614,0.01715361749999991,0.02182992999999995,A better
